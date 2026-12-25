@@ -16,7 +16,6 @@
   <a href="#download"><img src="https://img.shields.io/badge/Windows_10%2F11-2E6C60" alt="Windows 10/11"></a>
   <a href="#download"><img src="https://img.shields.io/badge/macOS_12%2B-598871" alt="macOS 12+"></a>
   <a href="#download"><img src="https://img.shields.io/badge/Linux_x64-8DAB7F" alt="Linux x64"></a>
-  <img src="https://img.shields.io/badge/price-free-846A49" alt="Price: free">
   <img src="https://img.shields.io/badge/works-offline-2E6C60" alt="Works offline">
   <img src="https://img.shields.io/badge/languages-English_%7C_T%C3%BCrk%C3%A7e-598871" alt="Languages: English and Turkish">
 </p>
