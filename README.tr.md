@@ -16,7 +16,6 @@
   <a href="#indir"><img src="https://img.shields.io/badge/Windows_10%2F11-2E6C60" alt="Windows 10/11"></a>
   <a href="#indir"><img src="https://img.shields.io/badge/macOS_12%2B-598871" alt="macOS 12+"></a>
   <a href="#indir"><img src="https://img.shields.io/badge/Linux_x64-8DAB7F" alt="Linux x64"></a>
-  <img src="https://img.shields.io/badge/fiyat-%C3%BCcretsiz-846A49" alt="Fiyat: ücretsiz">
   <img src="https://img.shields.io/badge/internet-gerekmez-2E6C60" alt="İnternet gerekmez">
   <img src="https://img.shields.io/badge/diller-T%C3%BCrk%C3%A7e_%7C_English-598871" alt="Diller: Türkçe ve İngilizce">
 </p>
@@ -229,4 +228,6 @@ Yalnızca tanıtım videosunda kullanıldı, uygulamada yok:
 
 Study Folder ders çalışmanıza yardım ediyorsa bu sayfaya yıldız verin. Başka öğrencilerin de onu bulmasına yardım eder.
 
-Mac sürümünü test eden Ilay'a ve Linux sürümünü test eden Ceren'e teşekkürler <3
+Mac sürümünü test eden Ilay'a , Windows sürüm testi için Başağa ve Linux sürüm testi için Ceren'e teşekkürler <3
+
+Aynı zamanda Çağla'ya bütün desteklerinden dolayı teşekkür ederim, iyi ki varsın <3

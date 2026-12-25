@@ -226,4 +226,6 @@ Used only in the trailer video, not in the app:
 
 If Study Folder helps you study, star this page. It helps other students find it.
 
-Thanks to Ilay for beta testing Mac version and Ceren for testing Linux version <3
+Thanks to Ilay for beta testing Mac version , Başak for beta testing Windows version and Ceren for beta testing Linux version 
+
+Also a huge thank you to Çağla, for all the support she gave me <3
