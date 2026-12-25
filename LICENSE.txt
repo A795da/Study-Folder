@@ -1,0 +1,58 @@
+Study Folder
+Copyright (c) 2026 A795da (https://github.com/A795da). All rights reserved.
+
+Study Folder is free to download and use. It is not open source.
+
+YOU MAY
+- download Study Folder from its official pages and use it for free, at home, at school or at work;
+- install it on as many of your own computers as you like;
+- share a link to an official page.
+
+YOU MAY NOT, without written permission from A795da,
+- upload, share or offer the program itself anywhere else (other websites, app stores, file-sharing
+  sites, bundles), whether for free or for money;
+- sell it, rent it or charge for it in any way;
+- change it, or share changed copies;
+- remove or change the name "A795da", this notice or the copyright information in the program;
+- present it, or a copy of it, as your own work.
+
+Official pages:
+- https://github.com/A795da
+- the Study Folder pages on itch.io and the Microsoft Store run by A795da
+
+The source code of Study Folder is private and not published. This license gives no rights to it: it
+does not allow copying, changing or reusing any part of the program's code.
+
+NO WARRANTY
+Study Folder is provided "as is", without any warranty. A795da is not responsible for any loss of data
+or any other damage that comes from using it. Keep your own copies of anything important.
+
+Parts made by others keep their own licenses:
+- The sounds come from Pixabay and are used under the Pixabay Content License
+  (https://pixabay.com/service/license-summary/). They may not be taken out of the program and shared
+  on their own. To use them yourself, download them from the original pages:
+  - "Single Church Bell 2" by Universfield
+    https://pixabay.com/sound-effects/film-special-effects-single-church-bell-2-352062/
+  - "Bell chord1" by pac007 (Freesound)
+    https://pixabay.com/sound-effects/musical-bell-chord1-83260/
+  - "Deep UI Chime" by SoundShelfStudio
+    https://pixabay.com/sound-effects/technology-deep-ui-chime-585839/
+  - "Chime bell" by imbecilinplus (Freesound)
+    https://pixabay.com/sound-effects/film-special-effects-chime-bell-29645/
+- The "no install needed" download includes Microsoft .NET, (c) .NET Foundation and Contributors,
+  under the MIT License. Its license and notices are in the "Licenses" folder that comes with that
+  download (dotnet-LICENSE.txt and dotnet-THIRD-PARTY-NOTICES.txt).
+- Some icons come from Figma's "Simple Design System" UI kit on Figma Community, by Figma
+  (https://www.figma.com/community/file/1380235722331273046/simple-design-system), some of them recoloured: arrow, plus, save,
+  trash, edit pencil, flag, repeat, clock, sound on, sound off and the GitHub icon. They are used under the
+  Creative Commons Attribution 4.0 license (https://creativecommons.org/licenses/by/4.0/).
+- The play and pause icons come from Google's Material 3 Design Kit (https://m3.material.io), recoloured,
+  also used under the Creative Commons Attribution 4.0 license.
+- The itch.io and GitHub logos belong to itch.io and GitHub; they are used only on buttons that link to
+  A795da's pages there. The itch.io logo is recoloured to fit the app.
+- All other pictures (the folder, paper, window buttons, clock, Pomodoro title, app icon and the other
+  icons) were drawn by A795da and are covered by this license.
+- The Linux and macOS downloads also include free fonts (SIL Open Font License) and libraries (MIT
+  License). They are listed, with their licenses, in the "licenses" folder of those downloads.
+
+Questions or permission requests: contact A795da through https://github.com/A795da.
